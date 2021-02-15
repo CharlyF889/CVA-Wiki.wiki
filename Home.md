@@ -1,5 +1,4 @@
-# Wiki CVA
-## ¡Bienvenido a la wiki del Centro Virtual de Aprendizaje ITESM!
+# ¡Bienvenido a la wiki del CVA!
 En esta sección encontraras una guía detallada para trabajar con la plantilla que se encuentra en el repositorio del CVA, de una manera mas responsiva, es decir, que en cualquier dispositivo, el usuario pueda interactuar con tu aplicación de una manera fluida y en donde el contenido se vea de la mejor manera.
 
 Navega a través de las paginas de la wiki y ten en cuenta que todo esta registrado en un repositorio para que puedas copiar lo que necesites del código y lo modifiques acorde a tu caso. Se utiliza código extraído de los folders Plantilla_App_Gratuitos y recursos-espire, los cuales obtenemos al clonar el repositorio, dentro de la carpeta en la cual deseamos trabajar, con el comando `git clone https://github.com/Centro-VIrtual-de-Aprendizaje-ITESM/cursos-web.git`. (Para este punto deberíamos sentirnos cómodos interactuando con la interfaz de comando de git)
