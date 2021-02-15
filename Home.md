@@ -5,7 +5,7 @@
 
 En esta sección encontraras una guía detallada para trabajar con la plantilla que se encuentra en el repositorio del CVA de una manera mas responsiva, es decir, que en cualquier dispositivo, el usuario pueda interactuar con tu aplicación de una manera fluida y en donde el contenido se vea de la mejor manera. 
 
-En esta wiki se utiliza código extraído del repositorio (en el apartado ´code´), específicamente los folders Plantilla_App_Gratuitos y recursos-espire que obtenemos al clonar el repositorio. Se trabajara con HTML, CSS y Javascript y el framework **Bootstrap**.
+En esta wiki se utiliza código extraído del repositorio (en el apartado `code`), específicamente los folders Plantilla_App_Gratuitos y recursos-espire que obtenemos al clonar el repositorio. Se trabajara con HTML, CSS y Javascript y el framework **Bootstrap**.
 
 > Al momento de clonar, nos dirigimos a la carpeta la cual deseamos trabajar, con el comando `git clone https://github.com/Centro-VIrtual-de-Aprendizaje-ITESM/cursos-web.git`.
 
