@@ -9,7 +9,7 @@ En esta wiki se trabajará con HTML, CSS y JavaScript y el framework **Bootstrap
 
 > Al momento de clonar, nos dirigimos a la carpeta en la cual deseamos trabajar, con el comando `git clone https://github.com/Centro-VIrtual-de-Aprendizaje-ITESM/cursos-web.git`.
 
-Esto abre tus posibilidades de crear contenido digital innovador que tenga un mejor beneficio en nuestros usuarios. ⚡ 
+Esta guía te permitirá crear contenido digital innovador que tenga un mejor beneficio en nuestros usuarios. ⚡ 
 Además, esta wiki es el medio donde alguien del equipo puede hacer sus aportaciones y consejos para seguir mejorando nuestro contenido. 😄
 
 ## Contenido de Wiki
