@@ -15,6 +15,6 @@ Además, esta wiki es el medio donde alguien del equipo puede hacer sus aportaci
 ## Contenido de Wiki
 - **1. Herramientas de Desarrollador**
 - **2. Consejos Responsive**
-- **3. Touch Events**
+- **3. Mouse & Touch Events**
 - **4. Actividades Interactivas**
 - **5. Ultimos Detalles - Imagenes y CSS**
