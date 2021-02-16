@@ -16,4 +16,5 @@ Además, esta wiki es el medio donde alguien del equipo puede hacer sus aportaci
 - **1. Herramientas de Desarrollador**
 - **2. Consejos Responsive**
 - **3. Touch Events**
-- **4. Imagenes y CSS**
+- **4. Actividades Interactivas**
+- **4. Ultimos Detalles - Imagenes y CSS**
