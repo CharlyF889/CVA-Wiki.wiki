@@ -7,7 +7,7 @@ En esta sección encontraras una guía complementaria para trabajar con la plant
 
 En esta wiki se trabajará con HTML, CSS y JavaScript y el framework **Bootstrap** utilizando código del repositorio (apartado `<> Code`), específicamente el folder Plantilla_App_Gratuitos que obtenemos al clonar el repositorio.
 
-> Al momento de clonar, nos dirigimos a la carpeta en la cual deseamos trabajar, con el comando `git clone https://github.com/Centro-VIrtual-de-Aprendizaje-ITESM/cursos-web.git`.
+> Nos dirigimos a la carpeta en la cual deseamos trabajar, y clonamos el repositorio con el comando `git clone https://github.com/Centro-VIrtual-de-Aprendizaje-ITESM/cursos-web.git`.
 
 Esta guía te permitirá crear contenido digital innovador que tenga un mejor beneficio en nuestros usuarios. ⚡ 
 Además, esta wiki es el medio donde alguien del equipo puede hacer sus aportaciones y consejos para seguir mejorando nuestro contenido. 😄
